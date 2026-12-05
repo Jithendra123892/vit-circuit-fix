@@ -1,0 +1,39 @@
+{
+  "N": 60,
+  "clean": 0.95,
+  "attacked": 0.1,
+  "top_heads": [
+    "L8H6",
+    "L5H11",
+    "L6H11",
+    "L11H1",
+    "L7H1",
+    "L11H4",
+    "L9H6",
+    "L11H6",
+    "L7H4",
+    "L11H7",
+    "L9H8",
+    "L11H0"
+  ],
+  "mask_cls_beta0.2": {
+    "attacked": 0.8666666666666667,
+    "clean": 0.9333333333333333
+  },
+  "mask_cls_beta0.0": {
+    "attacked": 0.8833333333333333,
+    "clean": 0.9333333333333333
+  },
+  "mask_all_beta0.2": {
+    "attacked": 0.75,
+    "clean": 0.85
+  },
+  "mask_all_beta0.0": {
+    "attacked": 0.8166666666666667,
+    "clean": 0.8166666666666667
+  },
+  "ablate_k16": {
+    "attacked": 0.55,
+    "clean": 0.85
+  }
+}

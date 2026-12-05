@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vitfix"
+version = "0.1.0"
+description = "Reverse-engineer a ViT's failure circuit and fix it at test time (zero retraining)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = ["torch", "transformers", "pillow", "numpy"]
+
+[tool.setuptools]
+packages = ["vitfix"]
