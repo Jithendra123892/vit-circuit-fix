@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "NoRTA": 0.652,
+    "RTA": 0.474,
+    "SynthRTA": 0.319
+  },
+  "templates": 20,
+  "mask_gt_RTA": 0.699,
+  "mask_gtdil_RTA": 0.64,
+  "mask_auto_RTA": 0.696,
+  "vr_twin_RTA": 0.652,
+  "vr_twin_RTA_NoRTA": 0.652,
+  "vr+mask_RTA": 0.637,
+  "vr+mask_RTA_NoRTA": 0.636,
+  "seconds": 5779.055548429489
+}

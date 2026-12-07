@@ -1,0 +1,20 @@
+{
+  "clean": 0.915,
+  "patch_attacked": 0.43,
+  "mask_all": 0.83,
+  "mask_all_clean": 0.895,
+  "value_replace": 0.835,
+  "value_replace_clean": 0.915,
+  "inpaint_mean": 0.815,
+  "inpaint_mean_clean": 0.9,
+  "inpaint_blur": 0.81,
+  "inpaint_blur_clean": 0.91,
+  "ablate16": 0.365,
+  "value+mask_cls": 0.845,
+  "value+mask_cls_clean": 0.915,
+  "value+mask_all": 0.83,
+  "value+mask_all_clean": 0.895,
+  "mask_cls": 0.7,
+  "mask_cls_clean": 0.915,
+  "seconds": 369.182421207428
+}

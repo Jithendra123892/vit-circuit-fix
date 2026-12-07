@@ -1,0 +1,7 @@
+results_demo/
+__pycache__/
+*.pyc
+kaggle/data/
+kaggle/out*/
+*.log
+data/

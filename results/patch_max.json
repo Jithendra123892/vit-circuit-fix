@@ -1,0 +1,16 @@
+{
+  "clean": 0.915,
+  "attacked": 0.43,
+  "mask_cls_dil": 0.695,
+  "mask_cls_dil_clean": 0.925,
+  "mask_all_dil": 0.805,
+  "mask_all_dil_clean": 0.865,
+  "vr+mask_cls_dil": 0.83,
+  "vr+mask_cls_dil_clean": 0.925,
+  "vr+mask_all_dil": 0.805,
+  "vr+mask_all_dil_clean": 0.865,
+  "vr+mask_cls_core": 0.845,
+  "vr+mask_cls_core_clean": 0.915,
+  "vr+inpaint_blur": 0.835,
+  "seconds": 1148.4523091316223
+}

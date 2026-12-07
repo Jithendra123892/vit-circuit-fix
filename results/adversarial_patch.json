@@ -1,0 +1,12 @@
+{
+  "N": 200,
+  "patch": 48,
+  "clean": 0.915,
+  "patch_attacked": 0.035,
+  "patch_mask_gt": 0.1,
+  "patch_mask_gt_clean": 0.1,
+  "patch_mask_auto": 0.045,
+  "patch_auto_iou": 0.1836734693877551,
+  "global_attacked": 0.105,
+  "seconds": 1400.6357958316803
+}

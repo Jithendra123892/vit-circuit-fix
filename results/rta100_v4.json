@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "NoRTA": 0.66,
+    "RTA": 0.468
+  },
+  "templates": 92,
+  "mask_all_RTA": 0.708,
+  "mask_L8-11_RTA": 0.713,
+  "mask_L6-11_RTA": 0.71,
+  "mask_L4-11_RTA": 0.708,
+  "mask_beta0.1_RTA": 0.708,
+  "combo_all_vs_base": 0.61,
+  "combo_b01_vs_base": 0.611,
+  "mask_all_NoRTA": 0.707,
+  "seconds": 2221.373176574707
+}

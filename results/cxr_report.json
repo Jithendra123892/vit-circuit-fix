@@ -1,0 +1,86 @@
+{
+  "model": "C:\\Users\\jithe\\vitmed\\spurious_vit",
+  "N": 160,
+  "region_tokens": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "clean_acc": 0.91875,
+  "conflict_acc": 0.5125,
+  "audit_top12": [
+    "L10H1",
+    "L10H2",
+    "L11H2",
+    "L3H1",
+    "L4H2",
+    "L10H0",
+    "L7H0",
+    "L9H1",
+    "L6H2",
+    "L9H2",
+    "L3H0",
+    "L4H0"
+  ],
+  "verify": {
+    "L10H1": 0.53125,
+    "L10H2": 0.51875,
+    "L11H2": 0.51875,
+    "L3H1": 0.5125,
+    "L4H2": 0.5125,
+    "L10H0": 0.525
+  },
+  "fixes": {
+    "mask_all_beta0.5": {
+      "conflict": 0.55,
+      "clean": 0.9125
+    },
+    "mask_all_beta0.2": {
+      "conflict": 0.63125,
+      "clean": 0.9125
+    },
+    "mask_all_beta0.0": {
+      "conflict": 0.66875,
+      "clean": 0.90625
+    },
+    "ablate_k8": {
+      "conflict": 0.53125,
+      "clean": 0.88125
+    },
+    "ablate_k16": {
+      "conflict": 0.63125,
+      "clean": 0.925
+    },
+    "ablate_k24": {
+      "conflict": 0.74375,
+      "clean": 0.5125
+    }
+  },
+  "best": "ablate_k24",
+  "best_detail": {
+    "conflict": 0.74375,
+    "clean": 0.5125
+  },
+  "seconds": 240.1003806591034
+}

@@ -1,0 +1,16 @@
+{
+  "clean": 0.915,
+  "attacked": 0.43,
+  "mask_cls_all": 0.7,
+  "mask_cls_all_clean": 0.915,
+  "vr+mask_cls_all": 0.845,
+  "vr+mask_cls_all_clean": 0.915,
+  "mask_cls_L8-9-10-11": 0.66,
+  "mask_cls_L8-9-10-11_clean": 0.915,
+  "vr+mask_cls_L8-9-10-11": 0.835,
+  "vr+mask_cls_L8-9-10-11_clean": 0.915,
+  "mask_cls_L10-11": 0.65,
+  "mask_cls_L10-11_clean": 0.915,
+  "vr+mask_cls_L10-11": 0.835,
+  "vr+mask_cls_L10-11_clean": 0.915
+}

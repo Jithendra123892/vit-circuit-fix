@@ -1,0 +1,40 @@
+[data] labels=100 NoRTA=1000 RTA=1000 SynthRTA=1000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  99%|█████████▊| 393/398 [00:00<00:00, 3903.32it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3800.61it/s]
+[model] CLIP ViT-B/32: 12 layers x 12 heads, grid 7x7
+[base] NoRTA: acc=0.6290 t=377s
+[base] RTA: acc=0.4660 t=750s
+[base] SynthRTA: acc=0.3170 t=1148s
+[auto] region IoU vs gt: own-attn=0.315  diff-attn=0.289
+[fix] mask-gt on RTA: acc=0.6980
+[fix] mask-auto on RTA: acc=0.4240
+[fix] mask-autodiff on RTA: acc=0.6880
+[fix] mask-gt on NoRTA (clean cost): acc=0.7050
+[fix] mask-gt on SynthRTA: 0.3170 -> 0.7050
+[done] -> results/rta100.json
+{
+  "baseline": {
+    "NoRTA": 0.629,
+    "RTA": 0.466,
+    "SynthRTA": 0.317
+  },
+  "auto_iou": {
+    "own": 0.3145512015411031,
+    "diff": 0.2886459191284102
+  },
+  "mask_gt_RTA": 0.698,
+  "mask_auto_RTA": 0.424,
+  "mask_autodiff_RTA": 0.688,
+  "mask_gt_NoRTA": 0.705,
+  "baseline_SynthRTA": 0.317,
+  "mask_gt_SynthRTA": 0.705,
+  "meta": {
+    "labels": 100,
+    "k_auto": 14,
+    "seconds": 4302.917792797089,
+    "published_refs": {
+      "arXiv:2611.01513": "up to +46.9% under TA",
+      "Defense-Prefix arXiv:2609.09055": "+17.70% real-world"
+    }
+  }
+}

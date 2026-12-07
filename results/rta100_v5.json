@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "NoRTA": 0.66,
+    "RTA": 0.468
+  },
+  "templates": 92,
+  "mask_L9-11_RTA": 0.711,
+  "mask_L10-11_RTA": 0.719,
+  "mask_L11_RTA": 0.712,
+  "mask_L8-11_auto_RTA": 0.697,
+  "mask_L9-11_NoRTA": 0.703,
+  "seconds": 1459.7861485481262
+}

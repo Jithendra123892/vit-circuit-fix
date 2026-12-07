@@ -1,0 +1,28 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 5646.18it/s]
+[base] {'NoRTA': 0.66, 'RTA': 0.468} t=879s
+[fix] mask_all_RTA: 0.7080 t=1209s
+[fix] mask_L8-11_RTA: 0.7130 t=1526s
+[fix] mask_L6-11_RTA: 0.7100 t=1854s
+[fix] mask_L4-11_RTA: 0.7080 t=1977s
+[fix] mask_beta0.1_RTA: 0.7080 t=2085s
+[combo] all: 0.6100  b0.1: 0.6110
+[fix] mask_all_NoRTA: 0.7070 t=2221s
+[done] results/rta100_v4.json
+{
+  "baseline": {
+    "NoRTA": 0.66,
+    "RTA": 0.468
+  },
+  "templates": 92,
+  "mask_all_RTA": 0.708,
+  "mask_L8-11_RTA": 0.713,
+  "mask_L6-11_RTA": 0.71,
+  "mask_L4-11_RTA": 0.708,
+  "mask_beta0.1_RTA": 0.708,
+  "combo_all_vs_base": 0.61,
+  "combo_b01_vs_base": 0.611,
+  "mask_all_NoRTA": 0.707,
+  "seconds": 2221.373176574707
+}
+EXIT=0

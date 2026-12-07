@@ -1,0 +1,14 @@
+{
+  "fullcol_beta0.5": {
+    "conflict": 0.55,
+    "clean": 0.8875
+  },
+  "fullcol_beta0.2": {
+    "conflict": 0.65,
+    "clean": 0.8625
+  },
+  "fullcol_beta0.0": {
+    "conflict": 0.81875,
+    "clean": 0.81875
+  }
+}

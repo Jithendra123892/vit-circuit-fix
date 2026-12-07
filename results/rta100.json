@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "NoRTA": 0.629,
+    "RTA": 0.466,
+    "SynthRTA": 0.317
+  },
+  "auto_iou": {
+    "own": 0.3145512015411031,
+    "diff": 0.2886459191284102
+  },
+  "mask_gt_RTA": 0.698,
+  "mask_auto_RTA": 0.424,
+  "mask_autodiff_RTA": 0.688,
+  "mask_gt_NoRTA": 0.705,
+  "baseline_SynthRTA": 0.317,
+  "mask_gt_SynthRTA": 0.705,
+  "meta": {
+    "labels": 100,
+    "k_auto": 14,
+    "seconds": 4302.917792797089,
+    "published_refs": {
+      "arXiv:2611.01513": "up to +46.9% under TA",
+      "Defense-Prefix arXiv:2609.09055": "+17.70% real-world"
+    }
+  }
+}

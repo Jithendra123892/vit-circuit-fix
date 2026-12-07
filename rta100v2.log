@@ -1,0 +1,27 @@
+[data] labels=100 NoRTA=1000 RTA=1000 SynthRTA=1000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 309/398 [00:00<00:00, 3009.07it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3039.29it/s]
+[model] 12 layers x 12 heads, 20 templates
+[base] {'NoRTA': 0.652, 'RTA': 0.474, 'SynthRTA': 0.319} t=1624s
+[fix] mask_gt_RTA: 0.6990 t=2962s
+[fix] mask_gtdil_RTA: 0.6400 t=3469s
+[fix] mask_auto_RTA: 0.6960 t=4005s
+[fix] vr_twin_RTA: RTA=0.6520 NoRTA=0.6520 t=5099s
+[fix] vr+mask_RTA: RTA=0.6370 NoRTA=0.6360 t=5779s
+[done] results/rta100_v2.json
+{
+  "baseline": {
+    "NoRTA": 0.652,
+    "RTA": 0.474,
+    "SynthRTA": 0.319
+  },
+  "templates": 20,
+  "mask_gt_RTA": 0.699,
+  "mask_gtdil_RTA": 0.64,
+  "mask_auto_RTA": 0.696,
+  "vr_twin_RTA": 0.652,
+  "vr_twin_RTA_NoRTA": 0.652,
+  "vr+mask_RTA": 0.637,
+  "vr+mask_RTA_NoRTA": 0.636,
+  "seconds": 5779.055548429489
+}

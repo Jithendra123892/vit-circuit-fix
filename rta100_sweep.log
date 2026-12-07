@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 7093.73it/s]
+[model] ready t=52s
+[fix] cls beta=0.2 on RTA: 0.6980
+[fix] all beta=0.0 on RTA: 0.6850
+[fix] all beta=0.2 on RTA: 0.6780
+[fix] autodiff k=20 on RTA: 0.6810
+[fix] autodiff k=28 on RTA: 0.6550
+[fix] all/0.0 on NoRTA: 0.6860
+[done] results/rta100_sweep.json {"mask_cls_beta0.2_RTA": 0.698, "mask_all_beta0.0_RTA": 0.685, "mask_all_beta0.2_RTA": 0.678, "mask_autodiff_k20_RTA": 0.681, "mask_autodiff_k28_RTA": 0.655, "mask_all_beta0_NoRTA": 0.686, "seconds": 1456.6275186538696}

@@ -1,0 +1,23 @@
+C:\Users\jithe\vit-circuit-fix\examples\adversarial_patch.py:43: VisibleDeprecationWarning: dtype(): align should be passed as Python or NumPy boolean but got `align=0`. Did you mean to pass a tuple to create a subarray type? (Deprecated NumPy 2.4)
+  d = pickle.load(f, encoding="bytes")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 7102.21it/s]
+[model] CLIP ViT-B/32 grid 7x7 N=200
+[base] clean=0.915
+[patch] attacked acc=0.035 t=894s
+[fix] patch mask-gt: attacked=0.100 clean=0.100
+[fix] patch mask-auto: attacked=0.045 (region IoU=0.184)
+[global] attacked acc=0.105 t=1401s
+[done] -> results/adversarial_patch.json
+{
+  "N": 200,
+  "patch": 48,
+  "clean": 0.915,
+  "patch_attacked": 0.035,
+  "patch_mask_gt": 0.1,
+  "patch_mask_gt_clean": 0.1,
+  "patch_mask_auto": 0.045,
+  "patch_auto_iou": 0.1836734693877551,
+  "global_attacked": 0.105,
+  "seconds": 1400.6357958316803
+}

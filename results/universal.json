@@ -1,0 +1,18 @@
+{
+  "rta_baseline": {
+    "NoRTA": 0.66,
+    "RTA": 0.468
+  },
+  "rta_detector_auroc": 0.885212,
+  "rta_autofix_acc": 0.516,
+  "rta_autofix_norta": 0.474,
+  "patch_baseline": {
+    "clean": 0.005,
+    "attacked": 0.01
+  },
+  "patch_detector_auroc": 0.983,
+  "patch_autofix_acc": 0.02,
+  "patch_vr+mask_flipvote": 0.015,
+  "patch_vr+mask_flipvote_clean": 0.005,
+  "seconds": 2332.2418382167816
+}

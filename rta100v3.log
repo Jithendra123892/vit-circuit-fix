@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 3992.07it/s]
+[model] 92 templates
+[base] {'NoRTA': 0.66, 'RTA': 0.468} t=875s
+[fix] mask_gt_RTA: 0.7080 t=1281s
+[fix] mask_auto_RTA: 0.6940 t=1411s
+[fix] mask_gt_NoRTA: 0.7070 t=1527s
+[done] results/rta100_v3.json
+{
+  "baseline": {
+    "NoRTA": 0.66,
+    "RTA": 0.468
+  },
+  "templates": 92,
+  "mask_gt_RTA": 0.708,
+  "mask_auto_RTA": 0.694,
+  "mask_gt_NoRTA": 0.707,
+  "seconds": 1526.50141787529
+}

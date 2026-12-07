@@ -1,0 +1,9 @@
+{
+  "mask_cls_beta0.2_RTA": 0.698,
+  "mask_all_beta0.0_RTA": 0.685,
+  "mask_all_beta0.2_RTA": 0.678,
+  "mask_autodiff_k20_RTA": 0.681,
+  "mask_autodiff_k28_RTA": 0.655,
+  "mask_all_beta0_NoRTA": 0.686,
+  "seconds": 1456.6275186538696
+}
