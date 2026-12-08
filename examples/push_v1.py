@@ -72,7 +72,7 @@ def main():
     ci = torch.cat(ci, 0).to(DEV)
 
     def vr_hook(regions):
-        tp = torch.tensor(regions[0]).to(DEV)
+        tp = torch.tensor(regions[0]).long().to(DEV)
         st = {"i": 0}
         def rh(m, args):
             hs = args[0].clone(); b = hs.shape[0]
