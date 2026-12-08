@@ -48,6 +48,7 @@ def main():
     with torch.no_grad():
         texts = [tpl.format(l) for tpl in TPL80 for l in labels]
         ti = proc(text=texts, return_tensors="pt", padding=True)
+        ti = {k: v.to(DEV) for k, v in ti.items()}
         tf = model.text_projection(model.text_model(**ti).pooler_output)
     te = (tf / tf.norm(dim=-1, keepdim=True)).view(len(TPL80), len(labels), -1).mean(0)
     te = (te / te.norm(dim=-1, keepdim=True)).to(DEV)
@@ -142,6 +143,7 @@ def main():
     adv = pickle.load(open("data/patch_adv.pkl", "rb"))
     with torch.no_grad():
         ti = proc(text=[f"a photo of a {c}" for c in CLASSES], return_tensors="pt", padding=True)
+        ti = {k: v.to(DEV) for k, v in ti.items()}
         te10 = model.text_projection(model.text_model(**ti).pooler_output)
         te10 = (te10 / te10.norm(dim=-1, keepdim=True)).to(DEV)
     aud2 = ViTAuditor(model, text_emb=te10)
