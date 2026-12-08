@@ -120,3 +120,15 @@ Source: examples/rta100_v5.py -> results/rta100_v5.json
 ## 4e. patch layer sweep (cached eps=1.0 attack)
 Source: examples/patch_layers.py -> results/patch_layers.json
   vr+mask_cls all layers: **0.845 @ clean 0.915** (best); L8-11/L10-11: 0.835 — all-layers wins for patches
+
+## 5. NEW: AutoDefender — zero-knowledge detect/localize/fix (vitfix/defend.py)
+No labels, no bbox, no clean twin at inference (calibration = unlabeled clean images only).
+  Attack DETECTOR AUROC (last-layer CLS top-k attention anomaly):
+    RTA-100 attacked vs clean: 0.885 | adversarial patch vs clean: 0.983
+  Honest negative: mean-attention auto-localization does NOT recover gt-region fix quality
+    (RTA autofix 0.516-0.536 vs 0.719 with gt/twin region). Detector works, localization needs the twin.
+## 6. NEW: basic ViT worst-group (WaterBirds-style), plain WinKawaks/vit-tiny, Kaggle T4
+Source: examples/basic_vit_worstgroup.py -> results/basic_vit_worstgroup.json
+  ERM: clean=0.908, conflict=0.618, worst-group per-class min=0.067
+  vitfix cue-region mask (CLS->region all layers): conflict=0.915 @ clean=0.907
+  head ablation: k=8 -> 0.795, k=16 -> 0.360 (over-ablation hurts)

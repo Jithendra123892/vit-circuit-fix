@@ -1,0 +1,57 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":6.528948462,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.528988689,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.400743482,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.400769641,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.400774718,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.400778794,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.007791485,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.007838274,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.007844615,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.007849091,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":43.22934262,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":43.22937215,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":43.229379342,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229384824,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229390371,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.22939564,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229400391,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229405056,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229410159,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229414899,"data":"dask-cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229421242,"data":"cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229430623,"data":"cudf-cu13 26.6.0 requires pyarrow\u003c24,\u003e=19.0.0, but you have pyarrow 26.0.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.229434201,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":44.440938202,"data":"\u001b[0mdatasets\r\n"}
+,{"stream_name":"stderr","time":44.874988827,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":44.875807043,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":44.875822975,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":44.87583147,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":44.875837305,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":44.875842231,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":44.875846616,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":44.87585122,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":44.875855738,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":44.875859592,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":44.875863734,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":44.875874167,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":44.875877553,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":44.875880197,"data":"IndexError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":44.875882883,"data":"/tmp/ipykernel_23/2837075181.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":44.875885679,"data":"      5 import os, shutil\n"}
+,{"stream_name":"stderr","time":44.875888308,"data":"      6 import glob\n"}
+,{"stream_name":"stderr","time":44.875890871,"data":"----\u003e 7 src = glob.glob('/kaggle/input/*vit*')[0]\n"}
+,{"stream_name":"stderr","time":44.875893637,"data":"      8 print('INPUT:', os.listdir(src))\n"}
+,{"stream_name":"stderr","time":44.875896236,"data":"      9 dst='/kaggle/working/vit-circuit-fix/data'\n"}
+,{"stream_name":"stderr","time":44.875898925,"data":"\n"}
+,{"stream_name":"stderr","time":44.875901436,"data":"IndexError: list index out of range\n"}
+,{"stream_name":"stderr","time":44.875904048,"data":"\n"}
+,{"stream_name":"stderr","time":47.231532825,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":47.231564487,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":47.381125597,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":47.381161252,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":48.21687138,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":48.298637205,"data":"[NbConvertApp] Writing 7043 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":51.078365914,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":51.647953075,"data":"[NbConvertApp] Writing 284709 bytes to __results__.html\n"}
+]

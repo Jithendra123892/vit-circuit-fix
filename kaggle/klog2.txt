@@ -1,0 +1,101 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":6.704530807,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.704571977,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.611177748,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.611202677,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.611212974,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.611215645,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.171662262,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.171689855,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.171696201,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.171704191,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":41.6461147,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":41.646144248,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":41.646148932,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646152727,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646156486,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.64615999,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646163552,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646168528,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.64617204,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646179771,"data":"dask-cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646182423,"data":"cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.646184919,"data":"cudf-cu13 26.6.0 requires pyarrow\u003c24,\u003e=19.0.0, but you have pyarrow 26.0.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":41.6461875,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":43.569078957,"data":"\u001b[0mtotal 12\r\n"}
+,{"stream_name":"stdout","time":43.569108367,"data":"drwxr-xr-x 3 root root 4096 Dec  8 02:02 .\r\n"}
+,{"stream_name":"stdout","time":43.569113651,"data":"drwxr-xr-x 8 root root 4096 Dec  8 02:02 ..\r\n"}
+,{"stream_name":"stdout","time":43.569117931,"data":"drwxr-xr-x 3 root root 4096 Dec  8 02:02 datasets\r\n"}
+,{"stream_name":"stdout","time":43.56912261,"data":"find: warning: you have specified the global option -maxdepth after the argument -name, but global options are not positional, i.e., -maxdepth affects tests specified before it as well as those specified after it.  Please specify global options before other arguments.\r\n"}
+,{"stream_name":"stdout","time":43.569127792,"data":"/kaggle/input/datasets/jithendramaddala/vit-circuit-fix-data\r\n"}
+,{"stream_name":"stdout","time":44.159015058,"data":"INPUT: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":51.688753982,"data":"DATA: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":58.408538459,"data":"cuda True Tesla T4\n"}
+,{"stream_name":"stdout","time":334.562913718,"data":"[transformers] You passed `num_labels=10` which is incompatible to the `id2label` map of length `1000`.\r\n"}
+,{"stream_name":"stdout","time":334.562960392,"data":"\rLoading weights:   0%|          | 0/200 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 200/200 [00:00\u003c00:00, 2966.57it/s]\r\n"}
+,{"stream_name":"stdout","time":334.562967642,"data":"[transformers] \u001b[1mViTForImageClassification LOAD REPORT\u001b[0m from: WinKawaks/vit-tiny-patch16-224\r\n"}
+,{"stream_name":"stdout","time":334.562973955,"data":"Key               | Status   |                                                                                           \r\n"}
+,{"stream_name":"stdout","time":334.562982053,"data":"------------------+----------+-------------------------------------------------------------------------------------------\r\n"}
+,{"stream_name":"stdout","time":334.562985032,"data":"classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([1000]) vs model:torch.Size([10])          \r\n"}
+,{"stream_name":"stdout","time":334.562987989,"data":"classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([1000, 192]) vs model:torch.Size([10, 192])\r\n"}
+,{"stream_name":"stdout","time":334.562990954,"data":"\r\n"}
+,{"stream_name":"stdout","time":334.562993638,"data":"Notes:\r\n"}
+,{"stream_name":"stdout","time":334.562996396,"data":"- MISMATCH:\tckpt weights were loaded, but they did not match the original empty weight shapes.\r\n"}
+,{"stream_name":"stdout","time":334.56299927,"data":"[train] ep0 loss=1.3053 t=46s\r\n"}
+,{"stream_name":"stdout","time":334.563002032,"data":"[train] ep1 loss=0.2703 t=87s\r\n"}
+,{"stream_name":"stdout","time":334.56300472,"data":"[model] vit-tiny 12L x 3H grid 14x14\r\n"}
+,{"stream_name":"stdout","time":334.563007449,"data":"[erm] clean=0.908 conflict=0.618\r\n"}
+,{"stream_name":"stdout","time":334.563010232,"data":"[audit] top heads: ['L11H2', 'L10H2', 'L11H1', 'L11H0', 'L10H1', 'L6H0', 'L10H0', 'L3H1']\r\n"}
+,{"stream_name":"stdout","time":334.563013028,"data":"[fix] mask: conflict=0.915 clean=0.907\r\n"}
+,{"stream_name":"stdout","time":334.563015732,"data":"[fix] ablate8: conflict=0.795\r\n"}
+,{"stream_name":"stdout","time":334.5630184,"data":"[fix] ablate16: conflict=0.360\r\n"}
+,{"stream_name":"stdout","time":334.563021068,"data":"[worst-group] conflict-set per-class min acc (ERM) = 0.067\r\n"}
+,{"stream_name":"stdout","time":334.563023783,"data":"[done] results/basic_vit_worstgroup.json\r\n"}
+,{"stream_name":"stdout","time":334.563033265,"data":"{\r\n"}
+,{"stream_name":"stdout","time":334.563035525,"data":"  \"erm_clean\": 0.9083333333333333,\r\n"}
+,{"stream_name":"stdout","time":334.563037833,"data":"  \"erm_conflict\": 0.6183333333333333,\r\n"}
+,{"stream_name":"stdout","time":334.563040068,"data":"  \"mask_cls_conflict\": 0.915,\r\n"}
+,{"stream_name":"stdout","time":334.563042317,"data":"  \"mask_cls_clean\": 0.9066666666666666,\r\n"}
+,{"stream_name":"stdout","time":334.563044577,"data":"  \"ablate8_conflict\": 0.795,\r\n"}
+,{"stream_name":"stdout","time":334.563046788,"data":"  \"ablate16_conflict\": 0.36,\r\n"}
+,{"stream_name":"stdout","time":334.563048993,"data":"  \"worst_group_conflict_erm\": 0.06666666666666667,\r\n"}
+,{"stream_name":"stdout","time":334.56305128,"data":"  \"seconds\": 261.7518527507782\r\n"}
+,{"stream_name":"stdout","time":334.563053509,"data":"}\r\n"}
+,{"stream_name":"stdout","time":723.622857668,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\r\n"}
+,{"stream_name":"stdout","time":723.62290651,"data":"  from pandas.core import (\r\n"}
+,{"stream_name":"stdout","time":723.622912255,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":723.62291719,"data":"\rLoading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 11934.97it/s]\r\n"}
+,{"stream_name":"stdout","time":723.622929096,"data":"[rta base] {'NoRTA': 0.661, 'RTA': 0.468}\r\n"}
+,{"stream_name":"stdout","time":723.62293268,"data":"[rta AUROC ml] 0.7704\r\n"}
+,{"stream_name":"stdout","time":723.622935587,"data":"[rta autofix ml L10-11] 0.5360 t=329s\r\n"}
+,{"stream_name":"stdout","time":723.622938587,"data":"[rta autofix ml L8-11] 0.5350 t=383s\r\n"}
+,{"stream_name":"stdout","time":723.622941541,"data":"Traceback (most recent call last):\r\n"}
+,{"stream_name":"stdout","time":723.622944581,"data":"  File \"/kaggle/working/vit-circuit-fix/examples/universal_v2.py\", line 132, in \u003cmodule\u003e\r\n"}
+,{"stream_name":"stdout","time":723.622948085,"data":"    main()\r\n"}
+,{"stream_name":"stdout","time":723.622950917,"data":"    ~~~~^^\r\n"}
+,{"stream_name":"stdout","time":723.622953778,"data":"  File \"/kaggle/working/vit-circuit-fix/examples/universal_v2.py\", line 96, in main\r\n"}
+,{"stream_name":"stdout","time":723.622956777,"data":"    aud2 = AutoDefender(model, text_emb=te10, k=9, layers=None).aud\r\n"}
+,{"stream_name":"stdout","time":723.622959791,"data":"           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":723.622962711,"data":"  File \"/kaggle/working/vit-circuit-fix/vitfix/defend.py\", line 19, in __init__\r\n"}
+,{"stream_name":"stdout","time":723.622965714,"data":"    self.layers = list(layers)\r\n"}
+,{"stream_name":"stdout","time":723.622968607,"data":"                  ~~~~^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":723.622971463,"data":"TypeError: 'NoneType' object is not iterable\r\n"}
+,{"stream_name":"stdout","time":723.722329671,"data":"results/basic_vit_worstgroup.json {\n"}
+,{"stream_name":"stdout","time":723.722367833,"data":"  \"erm_clean\": 0.9083333333333333,\n"}
+,{"stream_name":"stdout","time":723.722374857,"data":"  \"erm_conflict\": 0.6183333333333333,\n"}
+,{"stream_name":"stdout","time":723.722380206,"data":"  \"mask_cls_conflict\": 0.915,\n"}
+,{"stream_name":"stdout","time":723.722385275,"data":"  \"mask_cls_clean\": 0.9066666666666666,\n"}
+,{"stream_name":"stdout","time":723.722400988,"data":"  \"ablate8_conflict\": 0.795,\n"}
+,{"stream_name":"stdout","time":723.722405206,"data":"  \"ablate16_conflict\": 0.36,\n"}
+,{"stream_name":"stdout","time":723.722408561,"data":"  \"worst_group_conflict_erm\": 0.06666666666666667,\n"}
+,{"stream_name":"stdout","time":723.72241194,"data":"  \"seconds\": 261.7518527507782\n"}
+,{"stream_name":"stdout","time":723.722415228,"data":"}\n"}
+,{"stream_name":"stderr","time":726.680072197,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":726.68009721,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":726.822854936,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":726.822877706,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":727.599936544,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":727.672376091,"data":"[NbConvertApp] Writing 10834 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":730.129100365,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":730.61973535,"data":"[NbConvertApp] Writing 288556 bytes to __results__.html\n"}
+]

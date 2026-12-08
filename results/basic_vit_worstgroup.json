@@ -1,0 +1,11 @@
+{
+  "erm_clean": 0.9083333333333333,
+  "erm_conflict": 0.6183333333333333,
+  "mask_cls_conflict": 0.915,
+  "mask_cls_clean": 0.9066666666666666,
+  "ablate8_conflict": 0.795,
+  "ablate16_conflict": 0.36,
+  "worst_group_conflict_erm": 0.06666666666666667,
+  "run": "Kaggle T4 kernel jithendramaddala/vitfix-universal",
+  "seconds": 261.75
+}
