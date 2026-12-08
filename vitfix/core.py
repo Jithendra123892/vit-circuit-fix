@@ -87,6 +87,7 @@ class ViTAuditor:
         lgs = []
         for i in range(0, len(pils), batch):
             pv = processor(images=pils[i:i + batch], return_tensors="pt")["pixel_values"]
+            pv = pv.to(next(self.vm.parameters()).device)
             lgs.append(self.run(pv, hook_fn=hook_fn, cache=cache))
         return torch.cat(lgs, 0)
 
