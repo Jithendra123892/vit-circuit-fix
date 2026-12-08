@@ -37,7 +37,7 @@ def main():
     y = {t: sets[t].object_label.map({l: i for i, l in enumerate(labels)}).to_numpy() for t in sets}
     import json as _json
     def _bb(row):
-        ta = row["text_area"]
+        ta = row.text_area
         if isinstance(ta, str):
             ta = _json.loads(ta)
         return tuple(ta["bbox"])

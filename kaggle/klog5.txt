@@ -1,0 +1,54 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":6.342319041,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.342362138,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.167675664,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.167710585,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.16771603,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.16772,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.743666114,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.743706306,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.743712972,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.743717682,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":38.783619932,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":38.783656154,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":38.783660384,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783664599,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783669337,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783672703,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783675973,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783679051,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783682053,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783684987,"data":"dask-cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783687977,"data":"cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783690827,"data":"cudf-cu13 26.6.0 requires pyarrow\u003c24,\u003e=19.0.0, but you have pyarrow 26.0.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.783693931,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":39.677717877,"data":"\u001b[0mtotal 12\r\n"}
+,{"stream_name":"stdout","time":39.67774292,"data":"drwxr-xr-x 3 root root 4096 Dec  8 13:12 .\r\n"}
+,{"stream_name":"stdout","time":39.677747003,"data":"drwxr-xr-x 8 root root 4096 Dec  8 13:12 ..\r\n"}
+,{"stream_name":"stdout","time":39.677750499,"data":"drwxr-xr-x 3 root root 4096 Dec  8 13:12 datasets\r\n"}
+,{"stream_name":"stdout","time":39.677754895,"data":"find: warning: you have specified the global option -maxdepth after the argument -name, but global options are not positional, i.e., -maxdepth affects tests specified before it as well as those specified after it.  Please specify global options before other arguments.\r\n"}
+,{"stream_name":"stdout","time":39.677760563,"data":"/kaggle/input/datasets/jithendramaddala/vit-circuit-fix-data\r\n"}
+,{"stream_name":"stdout","time":40.266055967,"data":"INPUT: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":46.182848692,"data":"DATA: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":70.944439115,"data":"/usr/local/lib/python3.13/dist-packages/pandas/core/arrays/masked.py:63: UserWarning: Pandas requires version '1.5.0' or newer of 'bottleneck' (version '1.4.2' currently installed).\r\n"}
+,{"stream_name":"stdout","time":70.94447501,"data":"  from pandas.core import (\r\n"}
+,{"stream_name":"stdout","time":70.944480078,"data":"Traceback (most recent call last):\r\n"}
+,{"stream_name":"stdout","time":70.944485213,"data":"  File \"/kaggle/working/vit-circuit-fix/examples/push_v1.py\", line 190, in \u003cmodule\u003e\r\n"}
+,{"stream_name":"stdout","time":70.94449044,"data":"    main()\r\n"}
+,{"stream_name":"stdout","time":70.944495643,"data":"    ~~~~^^\r\n"}
+,{"stream_name":"stdout","time":70.944500868,"data":"  File \"/kaggle/working/vit-circuit-fix/examples/push_v1.py\", line 44, in main\r\n"}
+,{"stream_name":"stdout","time":70.944506059,"data":"    bboxes = {t: [_bb(r) for r in sets[t].itertuples()] for t in sets}\r\n"}
+,{"stream_name":"stdout","time":70.944511235,"data":"                  ~~~^^^\r\n"}
+,{"stream_name":"stdout","time":70.944516427,"data":"  File \"/kaggle/working/vit-circuit-fix/examples/push_v1.py\", line 40, in _bb\r\n"}
+,{"stream_name":"stdout","time":70.944521652,"data":"    ta = row[\"text_area\"]\r\n"}
+,{"stream_name":"stdout","time":70.944526847,"data":"         ~~~^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":70.944532087,"data":"TypeError: tuple indices must be integers or slices, not str\r\n"}
+,{"stream_name":"stderr","time":73.652781362,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":73.652816493,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":73.791925619,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":73.791967379,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":74.554471945,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":74.627102922,"data":"[NbConvertApp] Writing 7472 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":77.160756364,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":77.658856535,"data":"[NbConvertApp] Writing 283951 bytes to __results__.html\n"}
+]
