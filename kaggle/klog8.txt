@@ -1,0 +1,81 @@
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+[{"stream_name":"stderr","time":10.40154679,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.401589125,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.829008058,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.829037241,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.829043043,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.829047076,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.550589591,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.550619499,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.550625062,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.550629509,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":53.004682976,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":53.004712687,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":53.00472001,"data":"ydata-profiling 4.18.4 requires pandas!=1.4.0,\u003c3.0,\u003e1.5, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004725696,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004731142,"data":"google-colab 1.0.0 requires jupyter-server==2.20.0, but you have jupyter-server 2.12.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004735675,"data":"google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004739826,"data":"google-colab 1.0.0 requires requests==2.32.4, but you have requests 2.34.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004744114,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004748475,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.6.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004752799,"data":"dask-cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004757034,"data":"cudf-cu13 26.6.0 requires pandas\u003c2.4.0,\u003e=2.0, but you have pandas 3.1.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004761309,"data":"cudf-cu13 26.6.0 requires pyarrow\u003c24,\u003e=19.0.0, but you have pyarrow 26.0.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":53.004765667,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":54.850053346,"data":"\u001b[0mtotal 12\r\n"}
+,{"stream_name":"stdout","time":54.850083371,"data":"drwxr-xr-x 3 root root 4096 Dec  8 20:30 .\r\n"}
+,{"stream_name":"stdout","time":54.850093524,"data":"drwxr-xr-x 8 root root 4096 Dec  8 20:30 ..\r\n"}
+,{"stream_name":"stdout","time":54.850096567,"data":"drwxr-xr-x 3 root root 4096 Dec  8 20:30 datasets\r\n"}
+,{"stream_name":"stdout","time":54.850100572,"data":"find: warning: you have specified the global option -maxdepth after the argument -name, but global options are not positional, i.e., -maxdepth affects tests specified before it as well as those specified after it.  Please specify global options before other arguments.\r\n"}
+,{"stream_name":"stdout","time":54.850104399,"data":"/kaggle/input/datasets/jithendramaddala/vit-circuit-fix-data\r\n"}
+,{"stream_name":"stdout","time":55.451802426,"data":"INPUT: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":62.795137133,"data":"DATA: ['cifar', 'patch_adv.pkl', 'rta']\n"}
+,{"stream_name":"stdout","time":144.295319005,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295352953,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1790, in _call_impl\r\n"}
+,{"stream_name":"stdout","time":144.295359779,"data":"    return forward_call(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295364845,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/clip/modeling_clip.py\", line 468, in forward\r\n"}
+,{"stream_name":"stdout","time":144.295369747,"data":"    hidden_states = encoder_layer(\r\n"}
+,{"stream_name":"stdout","time":144.295374126,"data":"        hidden_states,\r\n"}
+,{"stream_name":"stdout","time":144.295378404,"data":"        attention_mask,\r\n"}
+,{"stream_name":"stdout","time":144.295383128,"data":"        **kwargs,\r\n"}
+,{"stream_name":"stdout","time":144.295387389,"data":"    )\r\n"}
+,{"stream_name":"stdout","time":144.295391551,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\r\n"}
+,{"stream_name":"stdout","time":144.295396107,"data":"    return self._call_impl(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295400454,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295404806,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1885, in _call_impl\r\n"}
+,{"stream_name":"stdout","time":144.295409336,"data":"    return inner()\r\n"}
+,{"stream_name":"stdout","time":144.295413567,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1833, in inner\r\n"}
+,{"stream_name":"stdout","time":144.295418169,"data":"    result = forward_call(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295422429,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_layers.py\", line 124, in forward_with_checkpointing\r\n"}
+,{"stream_name":"stdout","time":144.295428948,"data":"    return forward(self, *args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295438474,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/clip/modeling_clip.py\", line 371, in forward\r\n"}
+,{"stream_name":"stdout","time":144.295442228,"data":"    hidden_states, _ = self.self_attn(\r\n"}
+,{"stream_name":"stdout","time":144.295445134,"data":"                       ~~~~~~~~~~~~~~^\r\n"}
+,{"stream_name":"stdout","time":144.29544802,"data":"        hidden_states=hidden_states,\r\n"}
+,{"stream_name":"stdout","time":144.295451287,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295461293,"data":"        attention_mask=attention_mask,\r\n"}
+,{"stream_name":"stdout","time":144.295463818,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295466174,"data":"        **kwargs,\r\n"}
+,{"stream_name":"stdout","time":144.295468551,"data":"        ^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295470863,"data":"    )\r\n"}
+,{"stream_name":"stdout","time":144.295473154,"data":"    ^\r\n"}
+,{"stream_name":"stdout","time":144.295475433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1779, in _wrapped_call_impl\r\n"}
+,{"stream_name":"stdout","time":144.295478001,"data":"    return self._call_impl(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295480378,"data":"           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295482761,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1885, in _call_impl\r\n"}
+,{"stream_name":"stdout","time":144.295485255,"data":"    return inner()\r\n"}
+,{"stream_name":"stdout","time":144.295487635,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1833, in inner\r\n"}
+,{"stream_name":"stdout","time":144.295490097,"data":"    result = forward_call(*args, **kwargs)\r\n"}
+,{"stream_name":"stdout","time":144.295492469,"data":"  File \"/kaggle/working/vit-circuit-fix/vitfix/core.py\", line 234, in custom\r\n"}
+,{"stream_name":"stdout","time":144.295494975,"data":"    w[b, h, 0, tp] = w[b, h, 0, tp] * _beta\r\n"}
+,{"stream_name":"stdout","time":144.295498265,"data":"                     ~^^^^^^^^^^^^^\r\n"}
+,{"stream_name":"stdout","time":144.295500735,"data":"IndexError: tensors used as indices must be long, int, byte or bool tensors\r\n"}
+,{"stream_name":"stderr","time":147.162152248,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":147.162195461,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":147.345424936,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":147.345472882,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":148.149918394,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":148.223848855,"data":"[NbConvertApp] Writing 9231 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":150.811167454,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":151.372346456,"data":"[NbConvertApp] Writing 285399 bytes to __results__.html\n"}
+]

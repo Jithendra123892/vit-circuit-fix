@@ -228,7 +228,7 @@ class PerImageRegionMask:
                     sc = sc + mask
                 w = torch.softmax(sc, dim=-1)
                 for b in range(B):
-                    tp = _regions[_self._i + b].to(w.device)
+                    tp = _regions[_self._i + b].to(w.device).long()
                     for h in range(_nh):
                         if _mode == "cls":
                             w[b, h, 0, tp] = w[b, h, 0, tp] * _beta
