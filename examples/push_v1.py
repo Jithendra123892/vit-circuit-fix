@@ -35,7 +35,13 @@ def main():
     imgs = {t: [Image.open(io.BytesIO(b)).convert("RGB") for b in sets[t].image.map(lambda d: d["bytes"])] for t in sets}
     labels = sorted(df.object_label.unique())
     y = {t: sets[t].object_label.map({l: i for i, l in enumerate(labels)}).to_numpy() for t in sets}
-    bboxes = {t: [tuple(v) for v in sets[t][["x0", "y0", "x1", "y1"]].to_numpy()] for t in sets}
+    import json as _json
+    def _bb(row):
+        ta = row["text_area"]
+        if isinstance(ta, str):
+            ta = _json.loads(ta)
+        return tuple(ta["bbox"])
+    bboxes = {t: [_bb(r) for r in sets[t].itertuples()] for t in sets}
 
     model = CLIPModel.from_pretrained("openai/clip-vit-base-patch32", attn_implementation="eager").to(DEV).eval()
     proc = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
